@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Политика конфиденциальности — SetFlow</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      line-height: 1.6;
+      max-width: 42rem;
+      margin: 2rem auto;
+      padding: 0 1.25rem;
+      color: #1a1a1a;
+      background: #fff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e8e8e8; background: #121212; }
+      a { color: #8ab4ff; }
+      th, td { border-color: #444; }
+    }
+    h1 { font-size: 1.75rem; line-height: 1.25; }
+    h2 { font-size: 1.15rem; margin-top: 2rem; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+    th, td { border: 1px solid #ccc; padding: 0.5rem 0.65rem; text-align: left; vertical-align: top; }
+    th { background: rgba(0,0,0,.04); }
+    ul { padding-left: 1.25rem; }
+    .meta { color: #666; font-size: 0.95rem; }
+    @media (prefers-color-scheme: dark) { .meta { color: #aaa; } th { background: rgba(255,255,255,.06); } }
+  </style>
+</head>
+<body>
+  <h1>Политика конфиденциальности SetFlow</h1>
+  <p class="meta"><strong>Дата вступления в силу:</strong> 2026-06-17</p>
+
+  <h2>Кратко</h2>
+  <p>SetFlow хранит данные тренировок <strong>на вашем устройстве</strong>. Мы не собираем персональные данные на серверы разработчика. Опциональные функции (Google Drive, Health Connect / Apple Health) работают только по вашему действию.</p>
+
+  <h2>Какие данные обрабатываются</h2>
+  <table>
+    <thead>
+      <tr><th>Данные</th><th>Где хранятся</th><th>Зачем</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Программы, подходы, веса, заметки</td><td>Локальная база на телефоне</td><td>Работа приложения</td></tr>
+      <tr><td>Настройки (язык, тема, отдых)</td><td>Локально</td><td>Персонализация</td></tr>
+      <tr><td>Файлы бэкапа <code>.setflow</code></td><td>Устройство / выбранное вами облако</td><td>Резервное копирование</td></tr>
+      <tr><td>Google аккаунт (при синхронизации Drive)</td><td>Google</td><td>Только если вы включили синхронизацию</td></tr>
+      <tr><td>Health / Health Connect</td><td>Система Apple/Google</td><td>Только если вы включили запись тренировок</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Чего мы не делаем</h2>
+  <ul>
+    <li>Не продаём данные третьим лицам.</li>
+    <li>Не используем рекламные SDK.</li>
+    <li>Не требуем регистрации аккаунта SetFlow.</li>
+  </ul>
+
+  <h2>Безопасность</h2>
+  <p>В <strong>приватном режиме</strong> можно включить шифрование локальной базы (SQLCipher) с парольной фразой.</p>
+
+  <h2>Дети</h2>
+  <p>Приложение не предназначено для детей младше 13 лет.</p>
+
+  <h2>Контакты</h2>
+  <p>Вопросы по конфиденциальности: <a href="https://github.com/martitrofan/setflow-privacy/issues">GitHub Issues</a> (этот репозиторий).</p>
+
+  <h2>Изменения</h2>
+  <p>Актуальная версия политики публикуется по URL, указанному в карточке приложения в Google Play и App Store.</p>
+</body>
+</html>
